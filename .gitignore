@@ -1,0 +1,15 @@
+build/
+
+*.exe
+
+*.o
+
+*.obj
+
+*.pdb
+
+.vscode/
+
+CMakeFiles/
+
+CMakeCache.txt
